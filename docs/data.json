@@ -1,181 +1,96 @@
 {
- "updated": "2026-12-04T10:28:35.864946Z",
+ "updated": "2026-12-05T01:59:07.793269Z",
  "latest": {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "prices": {
-   "Bitcoin": 51173,
-   "Ethereum": 1566.45,
-   "BNB": 500.12,
-   "XRP": 0.819948,
-   "Solana": 67.54,
-   "Dogecoin": 0.055424,
-   "Chainlink": 8.49,
-   "Cardano": 0.138788
+   "Bitcoin": 43595,
+   "Ethereum": 1366.97,
+   "BNB": 423.17,
+   "XRP": 0.711494,
+   "Solana": 55.3,
+   "Dogecoin": 0.04465428,
+   "Chainlink": 7.25,
+   "Cardano": 0.115905
   },
   "ranges": [
    {
     "coin": "Bitcoin",
-    "low": 46861.1714,
-    "high": 55881.5721
+    "low": 39336.5459,
+    "high": 48314.4613
    },
    {
     "coin": "Ethereum",
-    "low": 1419.3301,
-    "high": 1728.8196
+    "low": 1228.2494,
+    "high": 1521.358
    },
    {
     "coin": "BNB",
-    "low": 457.6292,
-    "high": 546.556
+    "low": 378.7253,
+    "high": 472.8305
    },
    {
     "coin": "XRP",
-    "low": 0.726,
-    "high": 0.926
+    "low": 0.6255,
+    "high": 0.8093
    },
    {
     "coin": "Solana",
-    "low": 60.2617,
-    "high": 75.6974
+    "low": 48.6337,
+    "high": 62.88
    },
    {
     "coin": "Dogecoin",
-    "low": 0.0489,
-    "high": 0.0628
+    "low": 0.0389,
+    "high": 0.0513
    },
    {
     "coin": "Chainlink",
-    "low": 7.3677,
-    "high": 9.7832
+    "low": 6.3026,
+    "high": 8.3398
    },
    {
     "coin": "Cardano",
-    "low": 0.1209,
-    "high": 0.1593
+    "low": 0.1003,
+    "high": 0.1339
    }
   ],
-  "width_factor": 1.443,
-  "one_line": "Crypto markets crashed as Bitcoin hit its lowest level since 2024 following U.S. government warnings over quantum computing threats to encryption.",
+  "width_factor": 1.385,
+  "one_line": "Crypto markets plunged further today as industry-wide margin calls and quantum security fears drove Bitcoin below $44,000.",
   "moved": [
-   "Bitcoin dropped 4.5% in 24 hours to $51,173 after touching $51,163, triggered by U.S. government and NSA warnings regarding quantum security risks to legacy cryptography.",
-   "XRP fell 7.4% to $0.82 as broad sector anxiety mounted despite Ripple prioritizing quantum defenses on its ledger for 2027.",
-   "BNB declined 3.5% to $500.12 while Japan's Metaplanet announced plans to abandon its 100,000 Bitcoin acquisition target and potentially sell $400 million in BTC.",
-   "Solana and Ethereum posted slight 24-hour rebounds of 3.2% and 2.2% respectively as developers promised upcoming quantum-resistant upgrades."
+   "Bitcoin fell 17.15% to $43,595 as forced liquidations and ongoing encryption security concerns triggered broad selling.",
+   "Dogecoin dropped 21.66% to $0.0446, leading major altcoins lower in a sharp market-wide sell-off.",
+   "Solana slid 19.66% to $55.30 while Ethereum fell 14.77% to $1,366 amid heavy liquidations.",
+   "BNB declined 18.58% to $423.17 as news of forced margin calls on crypto-backed loans hit trader sentiment."
   ],
-  "traded": "Prices experienced a heavy selloff during the December 3 afternoon candle, dropping in a swift downward slide rather than a slow drift. A minor bounce occurred on December 4, meaning buyers stepped in slightly after the initial crash but failed to recover previous support levels.",
-  "versus_yesterday": "Market conditions deteriorated sharply compared to December 2, shifting from a mild pullback into an aggressive multi-day selloff led by crypto-specific security fears.",
+  "traded": "Prices experienced continuous selling rather than a quick spike. The charts showed a pattern of lower highs and lower lows across consecutive 12-hour candles. A lower low means every short bounce failed to reach the previous candle's high point.",
+  "versus_yesterday": "The sell-off has now extended into a two-day crash. Yesterday's initial shock from quantum threat warnings turned into forced liquidation cascades today.",
   "scenarios": [
    {
     "name": "Higher",
-    "prob": 25,
-    "text": "Technical relief buying and developer proposals for quantum-resistant code push Bitcoin back above $54,000."
+    "prob": 30,
+    "text": "Forced liquidations slow down, allowing buyers to step in and trigger a relief bounce."
    },
    {
     "name": "Roughly flat",
-    "prob": 50,
-    "text": "Markets consolidate around current lower support levels while investors process cryptography timelines and macro headwinds."
+    "prob": 45,
+    "text": "Prices stabilize near current low levels as extreme selling pressure temporarily pauses."
    },
    {
     "name": "Lower",
     "prob": 25,
-    "text": "Further panic selling from corporate holders or spot ETF redemptions breaks Bitcoin below $50,000."
+    "text": "Additional margin calls force another wave of selling, pushing Bitcoin toward the $40,000 level."
    }
   ],
-  "breaker": "A formal release of a validated quantum-resistant patch by Bitcoin Core developers that fully dispels encryption concerns.",
-  "learned": "Based on 20 historical sharp drop cases in our dataset, markets median performance the following day was -0.42%, with prices falling in 13 of those instances.",
-  "honesty": "Nine of our ten recent target ranges held true, but Bitcoin broke below its predicted lower bound as sudden panic produced unexpected downside volatility."
+  "breaker": "A clear industry-wide technical consensus that resolves the quantum encryption concerns.",
+  "learned": "Looking at 20 past sharp drop cases, the median next-day move was -0.42%, with prices falling in 13 of those cases. This historical data suggests panic selling often carries negative momentum into the following session.",
+  "honesty": "Nine out of our last ten predicted ranges held true, though Bitcoin broke below its predicted floor yesterday during the initial crash."
  },
- "width_factor": 1.443,
+ "width_factor": 1.385,
  "record": {
-  "scored": 252,
-  "hits": 162
+  "scored": 244,
+  "hits": 155
  },
  "recent_runs": [
-  {
-   "date": "2026-11-19",
-   "prices": {
-    "Bitcoin": 63688,
-    "Ethereum": 1803.7,
-    "BNB": 591.81,
-    "XRP": 0.988114,
-    "Solana": 74.79,
-    "Dogecoin": 0.059626,
-    "Chainlink": 9.23,
-    "Cardano": 0.15567
-   },
-   "ranges": [
-    {
-     "coin": "Bitcoin",
-     "low": 58069.8851,
-     "high": 69849.6533
-    },
-    {
-     "coin": "Ethereum",
-     "low": 1607.1271,
-     "high": 2024.3164
-    },
-    {
-     "coin": "BNB",
-     "low": 533.8734,
-     "high": 656.0339
-    },
-    {
-     "coin": "XRP",
-     "low": 0.8528,
-     "high": 1.1449
-    },
-    {
-     "coin": "Solana",
-     "low": 64.7725,
-     "high": 86.3568
-    },
-    {
-     "coin": "Dogecoin",
-     "low": 0.051,
-     "high": 0.0697
-    },
-    {
-     "coin": "Chainlink",
-     "low": 7.7795,
-     "high": 10.9509
-    },
-    {
-     "coin": "Cardano",
-     "low": 0.1307,
-     "high": 0.1854
-    }
-   ],
-   "width_factor": 1.715,
-   "one_line": "Crypto markets traded sideways today as Bitcoin dipped to $63,688 amid Federal Reserve rate-hike concerns and ongoing ETF outflows.",
-   "moved": [
-    "Bitcoin fell 0.6% to $63,688 as traders weighed Federal Reserve rate-hike threats and ongoing ETF outflows.",
-    "Ethereum rose 0.5% to $1,803 despite news of a $3.4 million vault exploit affecting block builders.",
-    "Solana and Cardano posted small gains around 1% as major altcoins tried to build support after last week's selloff.",
-    "Roundhill scrapped plans for Solana and XRP income ETFs, citing low market demand."
-   ],
-   "traded": "Prices drifted lower during the early hours before recovering slightly. Trading was quiet with narrow price ranges, meaning buyers and sellers were matched without any big price spikes.",
-   "versus_yesterday": "The market remained flat, marking three consecutive days of sideways trading after the severe losses recorded last week.",
-   "scenarios": [
-    {
-     "name": "Higher",
-     "prob": 25,
-     "text": "Institutional ETF buying resumes and macroeconomic concerns calm down, driving prices back toward resistance."
-    },
-    {
-     "name": "Roughly flat",
-     "prob": 50,
-     "text": "Bitcoin holds between $62,000 and $65,000 as traders wait for new economic data."
-    },
-    {
-     "name": "Lower",
-     "prob": 25,
-     "text": "Hawkish comments from the Federal Reserve or higher ETF redemptions trigger another breakdown."
-    }
-   ],
-   "breaker": "An unexpected interest rate cut signal or sudden massive ETF inflows would immediately invalidate this neutral view.",
-   "learned": "Interest rate macro news has only 3 cases in our data with a median next-day return of 0.51%, so the evidence is still thin.",
-   "honesty": "Our recent price ranges failed to capture last week's steep drop, meaning current range upper and lower limits should be treated with caution."
-  },
   {
    "date": "2026-11-20",
    "prices": {
@@ -1277,89 +1192,94 @@
    "breaker": "A formal release of a validated quantum-resistant patch by Bitcoin Core developers that fully dispels encryption concerns.",
    "learned": "Based on 20 historical sharp drop cases in our dataset, markets median performance the following day was -0.42%, with prices falling in 13 of those instances.",
    "honesty": "Nine of our ten recent target ranges held true, but Bitcoin broke below its predicted lower bound as sudden panic produced unexpected downside volatility."
+  },
+  {
+   "date": "2026-12-05",
+   "prices": {
+    "Bitcoin": 43595,
+    "Ethereum": 1366.97,
+    "BNB": 423.17,
+    "XRP": 0.711494,
+    "Solana": 55.3,
+    "Dogecoin": 0.04465428,
+    "Chainlink": 7.25,
+    "Cardano": 0.115905
+   },
+   "ranges": [
+    {
+     "coin": "Bitcoin",
+     "low": 39336.5459,
+     "high": 48314.4613
+    },
+    {
+     "coin": "Ethereum",
+     "low": 1228.2494,
+     "high": 1521.358
+    },
+    {
+     "coin": "BNB",
+     "low": 378.7253,
+     "high": 472.8305
+    },
+    {
+     "coin": "XRP",
+     "low": 0.6255,
+     "high": 0.8093
+    },
+    {
+     "coin": "Solana",
+     "low": 48.6337,
+     "high": 62.88
+    },
+    {
+     "coin": "Dogecoin",
+     "low": 0.0389,
+     "high": 0.0513
+    },
+    {
+     "coin": "Chainlink",
+     "low": 6.3026,
+     "high": 8.3398
+    },
+    {
+     "coin": "Cardano",
+     "low": 0.1003,
+     "high": 0.1339
+    }
+   ],
+   "width_factor": 1.385,
+   "one_line": "Crypto markets plunged further today as industry-wide margin calls and quantum security fears drove Bitcoin below $44,000.",
+   "moved": [
+    "Bitcoin fell 17.15% to $43,595 as forced liquidations and ongoing encryption security concerns triggered broad selling.",
+    "Dogecoin dropped 21.66% to $0.0446, leading major altcoins lower in a sharp market-wide sell-off.",
+    "Solana slid 19.66% to $55.30 while Ethereum fell 14.77% to $1,366 amid heavy liquidations.",
+    "BNB declined 18.58% to $423.17 as news of forced margin calls on crypto-backed loans hit trader sentiment."
+   ],
+   "traded": "Prices experienced continuous selling rather than a quick spike. The charts showed a pattern of lower highs and lower lows across consecutive 12-hour candles. A lower low means every short bounce failed to reach the previous candle's high point.",
+   "versus_yesterday": "The sell-off has now extended into a two-day crash. Yesterday's initial shock from quantum threat warnings turned into forced liquidation cascades today.",
+   "scenarios": [
+    {
+     "name": "Higher",
+     "prob": 30,
+     "text": "Forced liquidations slow down, allowing buyers to step in and trigger a relief bounce."
+    },
+    {
+     "name": "Roughly flat",
+     "prob": 45,
+     "text": "Prices stabilize near current low levels as extreme selling pressure temporarily pauses."
+    },
+    {
+     "name": "Lower",
+     "prob": 25,
+     "text": "Additional margin calls force another wave of selling, pushing Bitcoin toward the $40,000 level."
+    }
+   ],
+   "breaker": "A clear industry-wide technical consensus that resolves the quantum encryption concerns.",
+   "learned": "Looking at 20 past sharp drop cases, the median next-day move was -0.42%, with prices falling in 13 of those cases. This historical data suggests panic selling often carries negative momentum into the following session.",
+   "honesty": "Nine out of our last ten predicted ranges held true, though Bitcoin broke below its predicted floor yesterday during the initial crash."
   }
  ],
  "recent_forecasts": [
-  {
-   "coin": "binancecoin",
-   "name": "BNB",
-   "made_ms": 1796004314083,
-   "days": 7,
-   "price_then": 553.74,
-   "lo": 500.2382210519388,
-   "hi": 612.9639333739823,
-   "actual": null
-  },
-  {
-   "coin": "ripple",
-   "name": "XRP",
-   "made_ms": 1796004314083,
-   "days": 7,
-   "price_then": 0.934207,
-   "lo": 0.8144599297757588,
-   "hi": 1.0715600448131168,
-   "actual": null
-  },
-  {
-   "coin": "solana",
-   "name": "Solana",
-   "made_ms": 1796004314083,
-   "days": 7,
-   "price_then": 71.22,
-   "lo": 62.57161615582884,
-   "hi": 81.06372684010483,
-   "actual": null
-  },
-  {
-   "coin": "dogecoin",
-   "name": "Dogecoin",
-   "made_ms": 1796004314083,
-   "days": 7,
-   "price_then": 0.0572,
-   "lo": 0.049381485601216156,
-   "hi": 0.06625641088285569,
-   "actual": null
-  },
-  {
-   "coin": "chainlink",
-   "name": "Chainlink",
-   "made_ms": 1796004314083,
-   "days": 7,
-   "price_then": 9.1,
-   "lo": 7.7302920998209155,
-   "hi": 10.7124024462049,
-   "actual": null
-  },
-  {
-   "coin": "cardano",
-   "name": "Cardano",
-   "made_ms": 1796004314083,
-   "days": 7,
-   "price_then": 0.143616,
-   "lo": 0.12192711398564929,
-   "hi": 0.1691629923958309,
-   "actual": null
-  },
-  {
-   "coin": "bitcoin",
-   "name": "Bitcoin",
-   "made_ms": 1796092976066,
-   "days": 7,
-   "price_then": 60319,
-   "lo": 55299.360904240675,
-   "hi": 65794.2822757105,
-   "actual": null
-  },
-  {
-   "coin": "ethereum",
-   "name": "Ethereum",
-   "made_ms": 1796092976066,
-   "days": 7,
-   "price_then": 1689.75,
-   "lo": 1514.4834870489494,
-   "hi": 1885.2995670910975,
-   "actual": null
-  },
   {
    "coin": "binancecoin",
    "name": "BNB",
@@ -1578,6 +1498,86 @@
    "price_then": 0.138788,
    "lo": 0.12091461465622434,
    "hi": 0.1593033976807901,
+   "actual": null
+  },
+  {
+   "coin": "bitcoin",
+   "name": "Bitcoin",
+   "made_ms": 1796435811268,
+   "days": 7,
+   "price_then": 43595,
+   "lo": 39336.54593280347,
+   "hi": 48314.4612708641,
+   "actual": null
+  },
+  {
+   "coin": "ethereum",
+   "name": "Ethereum",
+   "made_ms": 1796435811268,
+   "days": 7,
+   "price_then": 1366.97,
+   "lo": 1228.249356182192,
+   "hi": 1521.35799745766,
+   "actual": null
+  },
+  {
+   "coin": "binancecoin",
+   "name": "BNB",
+   "made_ms": 1796435811268,
+   "days": 7,
+   "price_then": 423.17,
+   "lo": 378.72527854011383,
+   "hi": 472.83046325895833,
+   "actual": null
+  },
+  {
+   "coin": "ripple",
+   "name": "XRP",
+   "made_ms": 1796435811268,
+   "days": 7,
+   "price_then": 0.711494,
+   "lo": 0.6255029075041357,
+   "hi": 0.8093067289741619,
+   "actual": null
+  },
+  {
+   "coin": "solana",
+   "name": "Solana",
+   "made_ms": 1796435811268,
+   "days": 7,
+   "price_then": 55.3,
+   "lo": 48.63372760372606,
+   "hi": 62.880024844439546,
+   "actual": null
+  },
+  {
+   "coin": "dogecoin",
+   "name": "Dogecoin",
+   "made_ms": 1796435811268,
+   "days": 7,
+   "price_then": 0.04465428,
+   "lo": 0.03885537927505631,
+   "hi": 0.051318627163638976,
+   "actual": null
+  },
+  {
+   "coin": "chainlink",
+   "name": "Chainlink",
+   "made_ms": 1796435811268,
+   "days": 7,
+   "price_then": 7.25,
+   "lo": 6.302581742065479,
+   "hi": 8.339836300603732,
+   "actual": null
+  },
+  {
+   "coin": "cardano",
+   "name": "Cardano",
+   "made_ms": 1796435811268,
+   "days": 7,
+   "price_then": 0.115905,
+   "lo": 0.10034354606152784,
+   "hi": 0.13387975163607102,
    "actual": null
   }
  ]
