@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T14:14:13.423700Z",
+ "updated": "2026-12-18T19:30:21.585963Z",
  "total_events": 500,
  "patterns": {
   "regulation": {
@@ -58,14 +58,14 @@
    "recovered_in_week": 231
   },
   "sharp_drop": {
-   "cases": 20,
-   "next_day_median": -0.42,
+   "cases": 15,
+   "next_day_median": -0.1,
    "next_day_range": [
     -12.81,
     0.62
    ],
-   "fell_next_day": 13,
-   "week_median": -1.12,
+   "fell_next_day": 8,
+   "week_median": 3.14,
    "recovered_in_week": 10
   },
   "sharp_rise": {
@@ -81,81 +81,6 @@
   }
  },
  "recent": [
-  {
-   "t": 1794684347519,
-   "when": "2026-11-14 19:25 UTC",
-   "coin": "solana",
-   "name": "Solana",
-   "price": 72.29,
-   "move_pct": -3.55,
-   "category": "no_clear_cause",
-   "headline": "cause not identified",
-   "detail": "",
-   "source": "none found",
-   "confidence": "low",
-   "after_24h": -1.66,
-   "after_7d": -2.23
-  },
-  {
-   "t": 1794684475277,
-   "when": "2026-11-14 19:27 UTC",
-   "coin": "dogecoin",
-   "name": "Dogecoin",
-   "price": 0.059917,
-   "move_pct": -3.31,
-   "category": "no_clear_cause",
-   "headline": "cause not identified",
-   "detail": "",
-   "source": "none found",
-   "confidence": "low",
-   "after_24h": -2.09,
-   "after_7d": -7.87
-  },
-  {
-   "t": 1794684613264,
-   "when": "2026-11-14 19:30 UTC",
-   "coin": "chainlink",
-   "name": "Chainlink",
-   "price": 9.09,
-   "move_pct": -3.91,
-   "category": "no_clear_cause",
-   "headline": "cause not identified",
-   "detail": "",
-   "source": "none found",
-   "confidence": "low",
-   "after_24h": 1.61,
-   "after_7d": -4.98
-  },
-  {
-   "t": 1794684763576,
-   "when": "2026-11-14 19:32 UTC",
-   "coin": "cardano",
-   "name": "Cardano",
-   "price": 0.155102,
-   "move_pct": -2.75,
-   "category": "no_clear_cause",
-   "headline": "cause not identified",
-   "detail": "",
-   "source": "none found",
-   "confidence": "low",
-   "after_24h": -0.27,
-   "after_7d": -6.47
-  },
-  {
-   "t": 1794697688940,
-   "when": "2026-11-14 23:08 UTC",
-   "coin": "bitcoin",
-   "name": "Bitcoin",
-   "price": 63401,
-   "move_pct": -3.33,
-   "category": "no_clear_cause",
-   "headline": "cause not identified",
-   "detail": "",
-   "source": "none found",
-   "confidence": "low",
-   "after_24h": 2.86,
-   "after_7d": -5.29
-  },
   {
    "t": 1794697847941,
    "when": "2026-11-14 23:10 UTC",
@@ -455,6 +380,81 @@
    "confidence": "low",
    "after_24h": -0.66,
    "after_7d": 3.05
+  },
+  {
+   "t": 1797620889058,
+   "when": "2026-12-18 19:08 UTC",
+   "coin": "bitcoin",
+   "name": "Bitcoin",
+   "price": 45745,
+   "move_pct": 3.88,
+   "category": "no_clear_cause",
+   "headline": "cause not identified",
+   "detail": "",
+   "source": "none found",
+   "confidence": "low",
+   "after_24h": null,
+   "after_7d": null
+  },
+  {
+   "t": 1797621110245,
+   "when": "2026-12-18 19:11 UTC",
+   "coin": "ethereum",
+   "name": "Ethereum",
+   "price": 1499.62,
+   "move_pct": 5.09,
+   "category": "no_clear_cause",
+   "headline": "cause not identified",
+   "detail": "",
+   "source": "none found",
+   "confidence": "low",
+   "after_24h": null,
+   "after_7d": null
+  },
+  {
+   "t": 1797621298493,
+   "when": "2026-12-18 19:14 UTC",
+   "coin": "solana",
+   "name": "Solana",
+   "price": 57.85,
+   "move_pct": 5.55,
+   "category": "no_clear_cause",
+   "headline": "cause not identified",
+   "detail": "",
+   "source": "none found",
+   "confidence": "low",
+   "after_24h": null,
+   "after_7d": null
+  },
+  {
+   "t": 1797621782251,
+   "when": "2026-12-18 19:23 UTC",
+   "coin": "dogecoin",
+   "name": "Dogecoin",
+   "price": 0.04756979,
+   "move_pct": 4.85,
+   "category": "no_clear_cause",
+   "headline": "cause not identified",
+   "detail": "",
+   "source": "none found",
+   "confidence": "low",
+   "after_24h": null,
+   "after_7d": null
+  },
+  {
+   "t": 1797622218577,
+   "when": "2026-12-18 19:30 UTC",
+   "coin": "cardano",
+   "name": "Cardano",
+   "price": 0.130087,
+   "move_pct": 3.97,
+   "category": "no_clear_cause",
+   "headline": "cause not identified",
+   "detail": "",
+   "source": "none found",
+   "confidence": "low",
+   "after_24h": null,
+   "after_7d": null
   }
  ]
 }

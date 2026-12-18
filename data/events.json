@@ -3,81 +3,6 @@
   {
    "t": 1780444800000,
    "when": "2026-06-03",
-   "coin": "solana",
-   "name": "Solana",
-   "price": 74.139015,
-   "move_pct": -8.65,
-   "category": "sharp_drop",
-   "headline": "moved -8.7% in one day, about 4.0 times normal",
-   "detail": "Found by looking back through price history. The reason is not known.",
-   "source": "price history only",
-   "confidence": "low",
-   "after_24h": -3.5,
-   "after_7d": -12.43
-  },
-  {
-   "t": 1780444800000,
-   "when": "2026-06-03",
-   "coin": "ripple",
-   "name": "Ripple",
-   "price": 1.210223,
-   "move_pct": -6.58,
-   "category": "sharp_drop",
-   "headline": "moved -6.6% in one day, about 4.0 times normal",
-   "detail": "Found by looking back through price history. The reason is not known.",
-   "source": "price history only",
-   "confidence": "low",
-   "after_24h": -0.86,
-   "after_7d": -6.06
-  },
-  {
-   "t": 1780444800000,
-   "when": "2026-06-03",
-   "coin": "cardano",
-   "name": "Cardano",
-   "price": 0.212656,
-   "move_pct": -7.87,
-   "category": "sharp_drop",
-   "headline": "moved -7.9% in one day, about 3.1 times normal",
-   "detail": "Found by looking back through price history. The reason is not known.",
-   "source": "price history only",
-   "confidence": "low",
-   "after_24h": -5.85,
-   "after_7d": -22.33
-  },
-  {
-   "t": 1780444800000,
-   "when": "2026-06-03",
-   "coin": "dogecoin",
-   "name": "Dogecoin",
-   "price": 0.092615,
-   "move_pct": -8.25,
-   "category": "sharp_drop",
-   "headline": "moved -8.2% in one day, about 4.0 times normal",
-   "detail": "Found by looking back through price history. The reason is not known.",
-   "source": "price history only",
-   "confidence": "low",
-   "after_24h": -1.4,
-   "after_7d": -8.5
-  },
-  {
-   "t": 1780444800000,
-   "when": "2026-06-03",
-   "coin": "binancecoin",
-   "name": "Binancecoin",
-   "price": 650.115824,
-   "move_pct": -6.12,
-   "category": "sharp_drop",
-   "headline": "moved -6.1% in one day, about 4.6 times normal",
-   "detail": "Found by looking back through price history. The reason is not known.",
-   "source": "price history only",
-   "confidence": "low",
-   "after_24h": -4.64,
-   "after_7d": -8.79
-  },
-  {
-   "t": 1780444800000,
-   "when": "2026-06-03",
    "coin": "chainlink",
    "name": "Chainlink",
    "price": 8.364583,
@@ -7499,14 +7424,85 @@
    "confidence": "low",
    "after_24h": -0.66,
    "after_7d": 3.05
+  },
+  {
+   "t": 1797620889058,
+   "when": "2026-12-18 19:08 UTC",
+   "coin": "bitcoin",
+   "name": "Bitcoin",
+   "price": 45745,
+   "move_pct": 3.88,
+   "category": "no_clear_cause",
+   "headline": "cause not identified",
+   "detail": "",
+   "source": "none found",
+   "confidence": "low",
+   "after_24h": null,
+   "after_7d": null
+  },
+  {
+   "t": 1797621110245,
+   "when": "2026-12-18 19:11 UTC",
+   "coin": "ethereum",
+   "name": "Ethereum",
+   "price": 1499.62,
+   "move_pct": 5.09,
+   "category": "no_clear_cause",
+   "headline": "cause not identified",
+   "detail": "",
+   "source": "none found",
+   "confidence": "low",
+   "after_24h": null,
+   "after_7d": null
+  },
+  {
+   "t": 1797621298493,
+   "when": "2026-12-18 19:14 UTC",
+   "coin": "solana",
+   "name": "Solana",
+   "price": 57.85,
+   "move_pct": 5.55,
+   "category": "no_clear_cause",
+   "headline": "cause not identified",
+   "detail": "",
+   "source": "none found",
+   "confidence": "low",
+   "after_24h": null,
+   "after_7d": null
+  },
+  {
+   "t": 1797621782251,
+   "when": "2026-12-18 19:23 UTC",
+   "coin": "dogecoin",
+   "name": "Dogecoin",
+   "price": 0.04756979,
+   "move_pct": 4.85,
+   "category": "no_clear_cause",
+   "headline": "cause not identified",
+   "detail": "",
+   "source": "none found",
+   "confidence": "low",
+   "after_24h": null,
+   "after_7d": null
+  },
+  {
+   "t": 1797622218577,
+   "when": "2026-12-18 19:30 UTC",
+   "coin": "cardano",
+   "name": "Cardano",
+   "price": 0.130087,
+   "move_pct": 3.97,
+   "category": "no_clear_cause",
+   "headline": "cause not identified",
+   "detail": "",
+   "source": "none found",
+   "confidence": "low",
+   "after_24h": null,
+   "after_7d": null
   }
  ],
  "trail": {
   "bitcoin": [
-   {
-    "t": 1795748731286,
-    "p": 61391
-   },
    {
     "t": 1795783546702,
     "p": 61526
@@ -7694,13 +7690,13 @@
    {
     "t": 1797603253417,
     "p": 44036
+   },
+   {
+    "t": 1797620484829,
+    "p": 45745
    }
   ],
   "ethereum": [
-   {
-    "t": 1795748731286,
-    "p": 1724.83
-   },
    {
     "t": 1795783546702,
     "p": 1721.63
@@ -7888,13 +7884,13 @@
    {
     "t": 1797603253417,
     "p": 1427.0
+   },
+   {
+    "t": 1797620484829,
+    "p": 1499.62
    }
   ],
   "binancecoin": [
-   {
-    "t": 1795748731286,
-    "p": 561.29
-   },
    {
     "t": 1795783546702,
     "p": 563.24
@@ -8082,13 +8078,13 @@
    {
     "t": 1797603253417,
     "p": 429.35
+   },
+   {
+    "t": 1797620484829,
+    "p": 443.47
    }
   ],
   "ripple": [
-   {
-    "t": 1795748731286,
-    "p": 0.961714
-   },
    {
     "t": 1795783546702,
     "p": 0.970791
@@ -8276,13 +8272,13 @@
    {
     "t": 1797603253417,
     "p": 0.749046
+   },
+   {
+    "t": 1797620484829,
+    "p": 0.770755
    }
   ],
   "solana": [
-   {
-    "t": 1795748731286,
-    "p": 72.55
-   },
    {
     "t": 1795783546702,
     "p": 73.03
@@ -8470,13 +8466,13 @@
    {
     "t": 1797603253417,
     "p": 54.81
+   },
+   {
+    "t": 1797620484829,
+    "p": 57.85
    }
   ],
   "dogecoin": [
-   {
-    "t": 1795748731286,
-    "p": 0.057616
-   },
    {
     "t": 1795783546702,
     "p": 0.058675
@@ -8664,13 +8660,13 @@
    {
     "t": 1797603253417,
     "p": 0.045368
+   },
+   {
+    "t": 1797620484829,
+    "p": 0.04756979
    }
   ],
   "chainlink": [
-   {
-    "t": 1795748731286,
-    "p": 9.49
-   },
    {
     "t": 1795783546702,
     "p": 9.52
@@ -8858,13 +8854,13 @@
    {
     "t": 1797603253417,
     "p": 7.51
+   },
+   {
+    "t": 1797620484829,
+    "p": 7.75
    }
   ],
   "cardano": [
-   {
-    "t": 1795748731286,
-    "p": 0.150938
-   },
    {
     "t": 1795783546702,
     "p": 0.152509
@@ -9052,6 +9048,10 @@
    {
     "t": 1797603253417,
     "p": 0.125125
+   },
+   {
+    "t": 1797620484829,
+    "p": 0.130087
    }
   ]
  }
