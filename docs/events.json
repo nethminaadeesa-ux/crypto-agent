@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T22:10:11.199728Z",
+ "updated": "2026-12-23T02:58:27.196823Z",
  "total_events": 500,
  "patterns": {
   "regulation": {
@@ -58,15 +58,15 @@
    "recovered_in_week": 231
   },
   "sharp_drop": {
-   "cases": 15,
-   "next_day_median": -0.1,
+   "cases": 10,
+   "next_day_median": 0.35,
    "next_day_range": [
-    -12.81,
+    -2.28,
     0.62
    ],
-   "fell_next_day": 8,
-   "week_median": 3.14,
-   "recovered_in_week": 10
+   "fell_next_day": 3,
+   "week_median": 5.14,
+   "recovered_in_week": 9
   },
   "sharp_rise": {
    "cases": 21,
@@ -81,81 +81,6 @@
   }
  },
  "recent": [
-  {
-   "t": 1794697847941,
-   "when": "2026-11-14 23:10 UTC",
-   "coin": "ethereum",
-   "name": "Ethereum",
-   "price": 1739.8,
-   "move_pct": -5.02,
-   "category": "no_clear_cause",
-   "headline": "cause not identified",
-   "detail": "",
-   "source": "none found",
-   "confidence": "low",
-   "after_24h": 5.03,
-   "after_7d": -3.55
-  },
-  {
-   "t": 1794697980329,
-   "when": "2026-11-14 23:13 UTC",
-   "coin": "binancecoin",
-   "name": "BNB",
-   "price": 573.75,
-   "move_pct": -2.65,
-   "category": "no_clear_cause",
-   "headline": "cause not identified",
-   "detail": "",
-   "source": "none found",
-   "confidence": "low",
-   "after_24h": 3.82,
-   "after_7d": -4.62
-  },
-  {
-   "t": 1794698104044,
-   "when": "2026-11-14 23:15 UTC",
-   "coin": "ripple",
-   "name": "XRP",
-   "price": 0.894368,
-   "move_pct": -6.23,
-   "category": "no_clear_cause",
-   "headline": "cause not identified",
-   "detail": "",
-   "source": "none found",
-   "confidence": "low",
-   "after_24h": 8.52,
-   "after_7d": 3.54
-  },
-  {
-   "t": 1794698231080,
-   "when": "2026-11-14 23:17 UTC",
-   "coin": "solana",
-   "name": "Solana",
-   "price": 69.01,
-   "move_pct": -4.54,
-   "category": "no_clear_cause",
-   "headline": "cause not identified",
-   "detail": "",
-   "source": "none found",
-   "confidence": "low",
-   "after_24h": 4.96,
-   "after_7d": 1.56
-  },
-  {
-   "t": 1794698354726,
-   "when": "2026-11-14 23:19 UTC",
-   "coin": "dogecoin",
-   "name": "Dogecoin",
-   "price": 0.056067,
-   "move_pct": -6.43,
-   "category": "no_clear_cause",
-   "headline": "cause not identified",
-   "detail": "",
-   "source": "none found",
-   "confidence": "low",
-   "after_24h": 5.92,
-   "after_7d": -1.93
-  },
   {
    "t": 1794698478361,
    "when": "2026-11-14 23:21 UTC",
@@ -454,6 +379,81 @@
    "source": "none found",
    "confidence": "low",
    "after_24h": 2.39,
+   "after_7d": null
+  },
+  {
+   "t": 1797994003658,
+   "when": "2026-12-23 02:46 UTC",
+   "coin": "binancecoin",
+   "name": "BNB",
+   "price": 449.76,
+   "move_pct": -3.13,
+   "category": "no_clear_cause",
+   "headline": "cause not identified",
+   "detail": "",
+   "source": "none found",
+   "confidence": "low",
+   "after_24h": null,
+   "after_7d": null
+  },
+  {
+   "t": 1797994171575,
+   "when": "2026-12-23 02:49 UTC",
+   "coin": "solana",
+   "name": "Solana",
+   "price": 58.42,
+   "move_pct": -4.88,
+   "category": "no_clear_cause",
+   "headline": "cause not identified",
+   "detail": "",
+   "source": "none found",
+   "confidence": "low",
+   "after_24h": null,
+   "after_7d": null
+  },
+  {
+   "t": 1797994443287,
+   "when": "2026-12-23 02:54 UTC",
+   "coin": "dogecoin",
+   "name": "Dogecoin",
+   "price": 0.04941251,
+   "move_pct": -4.38,
+   "category": "no_clear_cause",
+   "headline": "cause not identified",
+   "detail": "",
+   "source": "none found",
+   "confidence": "low",
+   "after_24h": null,
+   "after_7d": null
+  },
+  {
+   "t": 1797994459817,
+   "when": "2026-12-23 02:54 UTC",
+   "coin": "chainlink",
+   "name": "Chainlink",
+   "price": 7.64,
+   "move_pct": -4.26,
+   "category": "no_clear_cause",
+   "headline": "No clear news catalyst found for the recent price drop",
+   "detail": "The recent headlines feature neutral and positive adoption news, such as ApeChain integrating Chainlink CCIP and partnerships. None of the provided headlines explain the sudden price decline.",
+   "source": "none found",
+   "confidence": "low",
+   "after_24h": null,
+   "after_7d": null
+  },
+  {
+   "t": 1797994704188,
+   "when": "2026-12-23 02:58 UTC",
+   "coin": "cardano",
+   "name": "Cardano",
+   "price": 0.125478,
+   "move_pct": -4.37,
+   "category": "no_clear_cause",
+   "headline": "cause not identified",
+   "detail": "",
+   "source": "none found",
+   "confidence": "low",
+   "after_24h": null,
    "after_7d": null
   }
  ]
