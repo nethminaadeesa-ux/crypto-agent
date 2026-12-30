@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T02:02:37.132977Z",
+ "updated": "2026-12-30T09:34:53.705932Z",
  "total_events": 500,
  "patterns": {
   "regulation": {
@@ -55,7 +55,7 @@
    ],
    "fell_next_day": 160,
    "week_median": 0.92,
-   "recovered_in_week": 235
+   "recovered_in_week": 237
   },
   "sharp_drop": {
    "cases": 10,
@@ -394,7 +394,7 @@
    "source": "none found",
    "confidence": "low",
    "after_24h": 0.82,
-   "after_7d": null
+   "after_7d": 1.44
   },
   {
    "t": 1797994171575,
@@ -409,7 +409,7 @@
    "source": "none found",
    "confidence": "low",
    "after_24h": 1.1,
-   "after_7d": null
+   "after_7d": 1.65
   },
   {
    "t": 1797994443287,
@@ -424,7 +424,7 @@
    "source": "none found",
    "confidence": "low",
    "after_24h": 0.79,
-   "after_7d": null
+   "after_7d": -6.7
   },
   {
    "t": 1797994459817,
