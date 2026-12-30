@@ -11499,97 +11499,94 @@
    "breaker": "A sudden shift in global equity markets or large institutional liquidations would break this consolidation pattern.",
    "learned": "Our library contains 449 cases of moves with no clear cause, where the median next-day return was 0.98% with prices falling in 160 cases.",
    "honesty": "All ten of our recent past price ranges hit their expected bounds, showing reliable accuracy during quiet market conditions."
+  },
+  {
+   "date": "2026-12-30",
+   "prices": {
+    "Bitcoin": 48207,
+    "Ethereum": 1540.95,
+    "BNB": 457.22,
+    "XRP": 0.750407,
+    "Solana": 59.48,
+    "Dogecoin": 0.04619926,
+    "Chainlink": 7.4,
+    "Cardano": 0.122827
+   },
+   "ranges": [
+    {
+     "coin": "Bitcoin",
+     "low": 43860.1062,
+     "high": 52984.7063
+    },
+    {
+     "coin": "Ethereum",
+     "low": 1398.9805,
+     "high": 1697.3266
+    },
+    {
+     "coin": "BNB",
+     "low": 416.2273,
+     "high": 502.2499
+    },
+    {
+     "coin": "XRP",
+     "low": 0.682,
+     "high": 0.8257
+    },
+    {
+     "coin": "Solana",
+     "low": 53.7295,
+     "high": 65.8459
+    },
+    {
+     "coin": "Dogecoin",
+     "low": 0.0414,
+     "high": 0.0515
+    },
+    {
+     "coin": "Chainlink",
+     "low": 6.6785,
+     "high": 8.1994
+    },
+    {
+     "coin": "Cardano",
+     "low": 0.1101,
+     "high": 0.137
+    }
+   ],
+   "width_factor": 1.129,
+   "one_line": "Crypto markets pulled back moderately today as Bitcoin slipped to $48,200 amid rising US Treasury yields.",
+   "moved": [
+    "Bitcoin fell 1.6% to $48,207 as rising US Treasury yields weighed on risk assets.",
+    "XRP dropped 2.5% to $0.75, leading broad altcoin weakness without a distinct catalyst.",
+    "Dogecoin dropped 2.5% to $0.046, extending a weekly decline of nearly 10%.",
+    "Solana lost 0.8% to $59.48 following news that Solana lender Save is closing after a security exploit."
+   ],
+   "traded": "Prices drifted lower steadily across successive four-hour candles rather than spiking down at once. A steady drift indicates consistent selling pressure without panic buying.",
+   "versus_yesterday": "Markets broke yesterday's brief pause, returning to the gentle downward trend that began after Bitcoin failed to stay above $50,000 on December 25.",
+   "scenarios": [
+    {
+     "name": "Higher",
+     "prob": 25,
+     "text": "Bitcoin recovers back above $49,000 as macro yield pressures ease during light holiday trading."
+    },
+    {
+     "name": "Roughly flat",
+     "prob": 50,
+     "text": "Prices remain constrained within current ranges through the end of the calendar year."
+    },
+    {
+     "name": "Lower",
+     "prob": 25,
+     "text": "Continued yield gains push Bitcoin down toward support near the $45,000 level."
+    }
+   ],
+   "breaker": "A sudden volume surge pushing Bitcoin decisively above $50,000 would cancel this downward drift.",
+   "learned": "Our historical data on security hacks shows a median next-day move of -0.35%, but this is based on only 3 cases so the evidence is still thin.",
+   "honesty": "All 10 recent 7-day forecast ranges hit their targets, indicating reliable performance during current low-volatility conditions."
   }
  ],
  "forecasts": [
-  {
-   "coin": "solana",
-   "name": "Solana",
-   "made_ms": 1794797734314,
-   "days": 7,
-   "price_then": 72.05,
-   "lo": 64.18813323834952,
-   "hi": 80.87480096552318,
-   "actual": 71.24123726909525,
-   "hit": true
-  },
-  {
-   "coin": "dogecoin",
-   "name": "Dogecoin",
-   "made_ms": 1794797734314,
-   "days": 7,
-   "price_then": 0.05923,
-   "lo": 0.05197437755692889,
-   "hi": 0.06749850724344673,
-   "actual": 0.05524594304649911,
-   "hit": true
-  },
-  {
-   "coin": "chainlink",
-   "name": "Chainlink",
-   "made_ms": 1794797734314,
-   "days": 7,
-   "price_then": 9.22,
-   "lo": 8.01935599405924,
-   "hi": 10.60040233442367,
-   "actual": 8.857211028493326,
-   "hit": true
-  },
-  {
-   "coin": "cardano",
-   "name": "Cardano",
-   "made_ms": 1794797734314,
-   "days": 7,
-   "price_then": 0.153973,
-   "lo": 0.13322083056959283,
-   "hi": 0.1779577910424107,
-   "actual": 0.14412508800574236,
-   "hit": true
-  },
-  {
-   "coin": "bitcoin",
-   "name": "Bitcoin",
-   "made_ms": 1794890534680,
-   "days": 7,
-   "price_then": 64974,
-   "lo": 59779.65419731106,
-   "hi": 70619.69047304882,
-   "actual": 61227.54737867492,
-   "hit": true
-  },
-  {
-   "coin": "ethereum",
-   "name": "Ethereum",
-   "made_ms": 1794890534680,
-   "days": 7,
-   "price_then": 1830.24,
-   "lo": 1654.4832685962117,
-   "hi": 2024.6674724261215,
-   "actual": 1709.3163560355863,
-   "hit": true
-  },
-  {
-   "coin": "binancecoin",
-   "name": "BNB",
-   "made_ms": 1794890534680,
-   "days": 7,
-   "price_then": 593.4,
-   "lo": 543.3003201771799,
-   "hi": 648.1195517889006,
-   "actual": 556.1438370893835,
-   "hit": true
-  },
-  {
-   "coin": "ripple",
-   "name": "XRP",
-   "made_ms": 1794890534680,
-   "days": 7,
-   "price_then": 0.963823,
-   "lo": 0.8345166101969398,
-   "hi": 1.1131651113688121,
-   "actual": 0.9397595189774717,
-   "hit": true
-  },
   {
    "coin": "solana",
    "name": "Solana",
@@ -14745,7 +14742,87 @@
    "lo": 0.10939396106253228,
    "hi": 0.1374406208346869,
    "actual": null
+  },
+  {
+   "coin": "bitcoin",
+   "name": "Bitcoin",
+   "made_ms": 1798595993537,
+   "days": 7,
+   "price_then": 48207,
+   "lo": 43860.106242191614,
+   "hi": 52984.70633353117,
+   "actual": null
+  },
+  {
+   "coin": "ethereum",
+   "name": "Ethereum",
+   "made_ms": 1798595993537,
+   "days": 7,
+   "price_then": 1540.95,
+   "lo": 1398.9805443651553,
+   "hi": 1697.3266083393166,
+   "actual": null
+  },
+  {
+   "coin": "binancecoin",
+   "name": "BNB",
+   "made_ms": 1798595993537,
+   "days": 7,
+   "price_then": 457.22,
+   "lo": 416.22733641660983,
+   "hi": 502.24987671342615,
+   "actual": null
+  },
+  {
+   "coin": "ripple",
+   "name": "XRP",
+   "made_ms": 1798595993537,
+   "days": 7,
+   "price_then": 0.750407,
+   "lo": 0.6820125184103915,
+   "hi": 0.8256603074698345,
+   "actual": null
+  },
+  {
+   "coin": "solana",
+   "name": "Solana",
+   "made_ms": 1798595993537,
+   "days": 7,
+   "price_then": 59.48,
+   "lo": 53.72953227147723,
+   "hi": 65.84591844433584,
+   "actual": null
+  },
+  {
+   "coin": "dogecoin",
+   "name": "Dogecoin",
+   "made_ms": 1798595993537,
+   "days": 7,
+   "price_then": 0.04619926,
+   "lo": 0.04142419276660135,
+   "hi": 0.051524760822097594,
+   "actual": null
+  },
+  {
+   "coin": "chainlink",
+   "name": "Chainlink",
+   "made_ms": 1798595993537,
+   "days": 7,
+   "price_then": 7.4,
+   "lo": 6.678527321432801,
+   "hi": 8.199412439964664,
+   "actual": null
+  },
+  {
+   "coin": "cardano",
+   "name": "Cardano",
+   "made_ms": 1798595993537,
+   "days": 7,
+   "price_then": 0.122827,
+   "lo": 0.1100807685330186,
+   "hi": 0.1370491152092096,
+   "actual": null
   }
  ],
- "width_factor": 1.1764027340731529
+ "width_factor": 1.1293466247102266
 }
