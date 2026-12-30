@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T17:47:10.267394Z",
+ "updated": "2026-12-30T23:51:06.267772Z",
  "total_events": 500,
  "patterns": {
   "regulation": {
@@ -58,15 +58,15 @@
    "recovered_in_week": 237
   },
   "sharp_drop": {
-   "cases": 10,
+   "cases": 9,
    "next_day_median": 0.35,
    "next_day_range": [
     -2.28,
     0.62
    ],
-   "fell_next_day": 3,
-   "week_median": 5.14,
-   "recovered_in_week": 9
+   "fell_next_day": 2,
+   "week_median": 4.94,
+   "recovered_in_week": 8
   },
   "sharp_rise": {
    "cases": 21,
@@ -81,21 +81,6 @@
   }
  },
  "recent": [
-  {
-   "t": 1794698478361,
-   "when": "2026-11-14 23:21 UTC",
-   "coin": "chainlink",
-   "name": "Chainlink",
-   "price": 8.67,
-   "move_pct": -4.62,
-   "category": "no_clear_cause",
-   "headline": "cause not identified",
-   "detail": "",
-   "source": "none found",
-   "confidence": "low",
-   "after_24h": 6.91,
-   "after_7d": -1.07
-  },
   {
    "t": 1794698618303,
    "when": "2026-11-14 23:23 UTC",
@@ -455,6 +440,21 @@
    "confidence": "low",
    "after_24h": 1.66,
    "after_7d": -2.26
+  },
+  {
+   "t": 1798674663259,
+   "when": "2026-12-30 23:51 UTC",
+   "coin": "bitcoin",
+   "name": "Bitcoin",
+   "price": 49739,
+   "move_pct": 2.49,
+   "category": "no_clear_cause",
+   "headline": "cause not identified",
+   "detail": "",
+   "source": "none found",
+   "confidence": "low",
+   "after_24h": null,
+   "after_7d": null
   }
  ]
 }
