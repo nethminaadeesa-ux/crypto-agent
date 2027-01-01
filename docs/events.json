@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T21:57:30.281882Z",
+ "updated": "2027-01-01T02:58:49.451628Z",
  "total_events": 500,
  "patterns": {
   "regulation": {
@@ -47,13 +47,13 @@
    "recovered_in_week": 3
   },
   "no_clear_cause": {
-   "cases": 449,
+   "cases": 450,
    "next_day_median": 0.98,
    "next_day_range": [
     -15.26,
     23.48
    ],
-   "fell_next_day": 160,
+   "fell_next_day": 161,
    "week_median": 0.91,
    "recovered_in_week": 237
   },
@@ -453,7 +453,7 @@
    "detail": "",
    "source": "none found",
    "confidence": "low",
-   "after_24h": null,
+   "after_24h": -0.82,
    "after_7d": null
   }
  ]
